@@ -151,6 +151,14 @@
   .link:hover{color:var(--accent);border-color:var(--accent)}
   .link .arr{transition:transform .2s}
   .link:hover .arr{transform:translate(2px,-2px)}
+  .clai-card{grid-template-columns:1fr 1.2fr}
+  .demo{margin:0;align-self:center}
+  .demo-video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:#11111b;box-shadow:var(--shadow)}
+  .demo figcaption{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:10px;text-align:right}
+  .more-card.wide{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px 32px;padding:24px 32px}
+  .more-card.wide .card-top{grid-column:1/-1}
+  .more-card.wide h3{margin:0;font-size:30px}
+  .more-card.wide .links{margin:0;padding:0}
   .more-card{background:transparent;border-style:dashed;border-color:var(--line-2)}
   .more-card h3 .it{color:var(--accent)}
   .more-card:hover .link{color:var(--accent);border-color:var(--accent)}
@@ -231,6 +239,8 @@
     .post time{grid-column:1/-1}
     .card.feature{gap:28px}
     .stats{justify-self:start}
+    .clai-card{grid-template-columns:1fr}
+    .more-card.wide{grid-template-columns:1fr}
     .projects{grid-template-columns:1fr}
   }
   @media (max-width:720px){
@@ -372,17 +382,25 @@
 
 
 
-      <article class="card reveal">
-        <div class="card-top"><span class="lang"><i style="background:#00ADD8"></i>Go</span><span>2026</span></div>
-        <h3>CLAI</h3>
-        <p>A natural-language terminal: type plain English and CLAI turns it into a shell command using a local model in Ollama — no API key, and nothing leaves your machine. Navigation like “go into src” really changes directory, it remembers recent requests and the folders around you, asks before running anything but a plain <code class="mono">cd</code>, and blocks destructive commands like <code class="mono">rm -rf ~</code>.</p>
-        <div class="tags"><span class="tag">Go</span><span class="tag">Ollama</span><span class="tag">Local LLM</span><span class="tag">CLI / REPL</span><span class="tag">Shell automation</span></div>
-        <div class="links"><a class="link" href="https://github.com/saikrishnapr17/CLAI" target="_blank" rel="noopener">Source <span class="arr">↗</span></a></div>
+      <article class="card feature clai-card reveal">
+        <div style="display:flex;flex-direction:column">
+          <div class="card-top"><span class="lang"><i style="background:#00ADD8"></i>Go</span><span>2026</span></div>
+          <h3>CLAI</h3>
+          <p>A natural-language terminal: type plain English and CLAI turns it into a shell command using a local model in Ollama — no API key, and nothing leaves your machine. “Take me to…” finds folders anywhere on your machine and really moves you there, failed commands get an automatic fix from the error message, and every command is risk-rated: deletes and overwrites need a typed “yes”, and disk wipes never run.</p>
+          <div class="tags"><span class="tag">Go</span><span class="tag">Ollama</span><span class="tag">Local LLM</span><span class="tag">CLI / REPL</span><span class="tag">Shell automation</span></div>
+          <div class="links"><a class="link" href="https://github.com/saikrishnapr17/CLAI" target="_blank" rel="noopener">Source <span class="arr">↗</span></a></div>
+        </div>
+        <figure class="demo">
+          <video class="demo-video" controls playsinline preload="none" poster="assets/clai-launch-poster.jpg" aria-label="CLAI launch video, 64 seconds, with music">
+            <source src="assets/clai-launch.mp4" type="video/mp4">
+          </video>
+          <figcaption>Launch film · 1:04 · sound on</figcaption>
+        </figure>
       </article>
 
 
 
-      <a class="card more-card reveal" href="https://github.com/saikrishnapr17" target="_blank" rel="noopener">
+      <a class="card more-card wide reveal" href="https://github.com/saikrishnapr17" target="_blank" rel="noopener">
         <div class="card-top"><span>github.com/saikrishnapr17</span><span>↗</span></div>
         <h3>More on <span class="it">GitHub</span></h3>
         <p>Experiments, coursework and works-in-progress live on my profile. New things land there first.</p>

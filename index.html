@@ -133,7 +133,7 @@
   .job li strong{color:var(--ink);font-weight:500}
 
   /* ---------- projects ---------- */
-  .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .card{position:relative;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:18px;
     padding:28px;transition:transform .25s,border-color .25s,box-shadow .25s}
   .card:hover{transform:translateY(-4px);border-color:var(--line-2);box-shadow:var(--shadow)}
@@ -231,6 +231,7 @@
     .post time{grid-column:1/-1}
     .card.feature{gap:28px}
     .stats{justify-self:start}
+    .projects{grid-template-columns:1fr}
   }
   @media (max-width:720px){
     .nav a{display:none}
@@ -387,13 +388,6 @@
         <div class="links"><a class="link" href="https://github.com/saikrishnapr17/CrowdCapital" target="_blank" rel="noopener">Source <span class="arr">↗</span></a></div>
       </article>
 
-      <article class="card reveal">
-        <div class="card-top"><span class="lang"><i style="background:#f1e05a"></i>JavaScript · Python</span><span>2024</span></div>
-        <h3>Converse AI</h3>
-        <p>A full-stack chat app with sign-up and login, a React + Material UI client with markdown-rendered replies, and a Flask server that routes conversations to Gemini and Llama models behind a single chat API.</p>
-        <div class="tags"><span class="tag">React</span><span class="tag">Material UI</span><span class="tag">Flask</span><span class="tag">Gemini</span><span class="tag">Llama</span></div>
-        <div class="links"><a class="link" href="https://github.com/saikrishnapr17/Converse-AI" target="_blank" rel="noopener">Source <span class="arr">↗</span></a></div>
-      </article>
 
       <a class="card more-card reveal" href="https://github.com/saikrishnapr17" target="_blank" rel="noopener">
         <div class="card-top"><span>github.com/saikrishnapr17</span><span>↗</span></div>

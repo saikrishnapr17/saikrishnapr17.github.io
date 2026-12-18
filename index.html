@@ -106,11 +106,9 @@
   .btn svg{width:15px;height:15px;fill:currentColor;flex:none}
   .btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
   .btn.solid:hover{background:var(--accent);border-color:var(--accent);color:#fff}
-  .stats{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:16px;background:var(--paper);overflow:hidden;box-shadow:var(--shadow)}
-  .stat{padding:20px 22px}
-  .stat:nth-child(odd){border-right:1px solid var(--line)}
-  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .stat b{display:block;font-family:var(--serif);font-weight:400;font-size:40px;line-height:1;letter-spacing:-.02em}
+  .stats{display:grid;justify-self:end;max-width:340px;border:1px solid var(--line);border-radius:16px;background:var(--paper);overflow:hidden;box-shadow:var(--shadow)}
+  .stat{padding:24px 26px}
+  .stat b{display:block;font-family:var(--serif);font-weight:400;font-size:52px;line-height:1;letter-spacing:-.02em}
   .stat b span{color:var(--accent)}
   .stat small{display:block;margin-top:8px;font-size:13px;color:var(--muted);line-height:1.4}
 
@@ -232,6 +230,7 @@
     .post{grid-template-columns:1fr auto;gap:8px 20px}
     .post time{grid-column:1/-1}
     .card.feature{gap:28px}
+    .stats{justify-self:start}
   }
   @media (max-width:720px){
     .nav a{display:none}
@@ -275,11 +274,8 @@
           <a class="btn" href="https://saikrishnapuranam.substack.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 1h13v1.8h-13zM1.5 4.4h13v1.8h-13zM1.5 7.8h13V15L8 11.4 1.5 15z"/></svg>Substack</a>
         </div>
       </div>
-      <div class="stats rise r4" aria-label="At a glance">
-        <div class="stat"><b>4</b><small>engineering roles, from early-stage startup to USAA</small></div>
-        <div class="stat"><b>60h<span>→</span>3h</b><small>GPU inference runtime, USAA capstone</small></div>
-        <div class="stat"><b>400<span>+</span></b><small>daily LLM eval runs monitored in production</small></div>
-        <div class="stat"><b>'26</b><small>B.S. Computer Science, UT Dallas</small></div>
+      <div class="stats rise r4">
+        <div class="stat"><b>May <span>'26</span></b><small>B.S. Computer Science graduate, University of Texas at Dallas</small></div>
       </div>
     </div>
   </div>

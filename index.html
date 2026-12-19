@@ -151,7 +151,7 @@
   .link:hover{color:var(--accent);border-color:var(--accent)}
   .link .arr{transition:transform .2s}
   .link:hover .arr{transform:translate(2px,-2px)}
-  .more-card{background:transparent;border-style:dashed;border-color:var(--line-2)}
+  .more-card{grid-column:1/-1;background:transparent;border-style:dashed;border-color:var(--line-2)}
   .more-card h3 .it{color:var(--accent)}
   .more-card:hover .link{color:var(--accent);border-color:var(--accent)}
   .bench{border:1px solid var(--line);border-radius:12px;overflow:hidden;align-self:center;background:var(--bg)}
@@ -378,6 +378,14 @@
         <p>A natural-language terminal: type plain English and CLAI turns it into a shell command using a local model in Ollama — no API key, and nothing leaves your machine. “Take me to…” finds folders anywhere on your machine and really moves you there, failed commands get an automatic fix from the error message, and every command is risk-rated: deletes and overwrites need a typed “yes”, and disk wipes never run.</p>
         <div class="tags"><span class="tag">Go</span><span class="tag">Ollama</span><span class="tag">Local LLM</span><span class="tag">CLI / REPL</span><span class="tag">Shell automation</span></div>
         <div class="links"><a class="link" href="https://github.com/saikrishnapr17/CLAI" target="_blank" rel="noopener">Source <span class="arr">↗</span></a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="lang"><i style="background:#3572A5"></i>Python</span><span>Dec 2026</span></div>
+        <h3>TacticView</h3>
+        <p>A macOS menu bar app that explains football tactics from whatever match is on your screen. Pause, draw around a zone of the pitch, and get a plain-language read of what’s happening there: YOLO finds the players and ball, shirt colours split the teams, and Python works out pressure, passing lanes and overloads before a local vision model writes the explanation. Live mode keeps the last few seconds in memory so a video model can explain how the moment built up. Everything runs on your machine.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">YOLO11</span><span class="tag">Qwen2.5-VL</span><span class="tag">MLX</span><span class="tag">Ollama</span><span class="tag">macOS</span></div>
+        <div class="links"><a class="link" href="https://github.com/saikrishnapr17/TacticView" target="_blank" rel="noopener">Source <span class="arr">↗</span></a></div>
       </article>
 
 
